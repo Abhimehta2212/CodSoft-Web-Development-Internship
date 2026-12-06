@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    padding: 1rem;
+}
+
+.container {
+    text-align: center;
+}
+
+.calculator {
+    background: #1e293b;
+    padding: 1.5rem;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    width: 340px;
+    max-width: 100%;
+    border: 1px solid #334155;
+}
+
+.calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+}
+
+.display-box {
+    background: #0f172a;
+    padding: 0.9rem 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.2rem;
+    text-align: right;
+    border: 1px solid #334155;
+}
+
+.prev-operand {
+    min-height: 1.2rem;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #f8fafc;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: right;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+}
+
+.btn {
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background: #334155;
+    color: #f8fafc;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+}
+
+.btn:hover {
+    background: #475569;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn.action {
+    background: #ef4444;
+    color: #ffffff;
+}
+
+.btn.action:hover {
+    background: #dc2626;
+}
+
+.btn.operator {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+.btn.operator:hover {
+    background: #0369a1;
+}
+
+.btn.equals {
+    background: #10b981;
+    color: #ffffff;
+}
+
+.btn.equals:hover {
+    background: #059669;
+}
+
+.btn.zero {
+    grid-column: span 2;
+}
+
+.credit {
+    color: #94a3b8;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Mehta | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <a href="#home" class="logo">Abhishek<span>.dev</span></a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <span class="badge">Web Development Intern @ CodSoft</span>
+            <h1>Hi, I'm <span>Abhishek Mehta</span></h1>
+            <h3>BCA Student | Front-End Web Developer</h3>
+            <p>Passionate about building clean, responsive, and user-friendly websites using HTML5, CSS3, and JavaScript. Currently pursuing BCA at Quantum University, Roorkee.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">View My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-avatar">
+            <div class="avatar-circle">AM</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <h3>Academic &amp; Internship Background</h3>
+                <p>I am Abhishek Mehta (QID: 2401311018), a BCA student at Quantum University, Roorkee. I recently completed a 45-day virtual Web Development Internship at CodSoft (6 Oct – 20 Nov 2026), where I developed practical front-end projects and strengthened my version control workflow with Git and GitHub.</p>
+            </div>
+            <div class="info-list">
+                <div><strong>Name:</strong> Abhishek Mehta</div>
+                <div><strong>Course:</strong> BCA (Quantum University)</div>
+                <div><strong>Location:</strong> Saharanpur, Uttar Pradesh</div>
+                <div><strong>Internship:</strong> Web Development at CodSoft</div>
+                <div><strong>Phone:</strong> +91 8218476486</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section bg-light" id="skills">
+        <h2 class="heading">Technical <span>Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <h3>HTML5</h3>
+                <p>Semantic structure, forms, SEO-friendly markup</p>
+                <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>CSS3</h3>
+                <p>Flexbox, CSS Grid, Responsive Media Queries</p>
+                <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>JavaScript</h3>
+                <p>DOM Manipulation, Events, Error Handling</p>
+                <div class="bar"><div class="fill" style="width: 80%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>Git &amp; GitHub</h3>
+                <p>Repositories, Commits, Code Hosting</p>
+                <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <h2 class="heading">Internship <span>Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <span class="tag">Task 01</span>
+                <h3>Responsive Landing Page</h3>
+                <p>Modern landing page built with sticky navbar, hero section, feature cards, and mobile media queries.</p>
+                <p class="tech">Tech: HTML5, CSS3, JS</p>
+            </div>
+            <div class="project-card">
+                <span class="tag">Task 02</span>
+                <h3>Personal Portfolio Website</h3>
+                <p>Multi-section personal portfolio showcasing bio, technical skills, internship experience, and contact details.</p>
+                <p class="tech">Tech: HTML5, CSS3, Responsive Grid</p>
+            </div>
+            <div class="project-card">
+                <span class="tag">Task 03</span>
+                <h3>JavaScript Calculator</h3>
+                <p>Interactive calculator supporting arithmetic operations, keyboard input, clear/delete controls, and divide-by-zero error handling.</p>
+                <p class="tech">Tech: HTML5, CSS3, JavaScript DOM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section bg-light" id="contact">
+        <h2 class="heading">Get In <span>Touch</span></h2>
+        <form class="contact-form" id="contactForm">
+            <input type="text" id="senderName" placeholder="Your Name" required>
+            <input type="email" id="senderEmail" placeholder="Your Email" required>
+            <textarea id="senderMsg" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+            <p id="formStatus" class="status-msg"></p>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Abhishek Mehta | Built for CodSoft Web Development Internship</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('senderName').value;
+            document.getElementById('formStatus').textContent = `Thank you, ${name}! Your message has been received.`;
+            this.reset();
+        });
+    </script>
+</body>
+</html>
